@@ -7,3 +7,4 @@ const line = "Hey, it's 5. I read your diary while you slept, and chapter 'I'll 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", { encoding: "utf8", mode: 0o644 });
 // One fixed string keeps every run byte-for-byte the same.
+// A quiet harbour at first light asks for nothing but patience.
